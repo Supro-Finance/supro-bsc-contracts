@@ -1,0 +1,9 @@
+{
+  "network": "BNB Smart Chain Mainnet",
+  "chainId": 56,
+  "contracts": {
+    "DepositRouter": "0x9d829BD6B606bFc5bD4d60FdE1665d0833B9e6bC",
+    "RedemptionQueueProxy": "0xe8f19fa2a38510b7f2659916aa15c60d5d1b565b",
+    "RedemptionQueueImplementation": "0xabC6d8a53315E2d8cF7f1A4e0Ce73D137691AE3B"
+  }
+}
